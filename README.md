@@ -6,7 +6,7 @@ deployed app, and contribute to open-source Python libraries.
 - 🧠 Built a **neural network from scratch in NumPy** (hand-written backpropagation, Adam, calibration) that
   predicts customer churn *and* how much a retention offer helps
 - 📊 Interested in causal inference, explainable ML and LLM tooling
-- 🌍 **20 merged pull requests** in open-source projects including kornia, aeon, scikit-hep/uproot5 and FOSSASIA
+- 🌍 **21 merged pull requests** in open-source projects including kornia, aeon, scikit-hep/uproot5 and FOSSASIA
 - 📫 [LinkedIn](https://www.linkedin.com/in/anshuman-nayan-22a588273/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anshuman%20Nayan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshuman-nayan-22a588273/)
@@ -35,7 +35,7 @@ using causal uplift modelling.
 
 ## 🌍 Open-source contributions
 
-20 merged pull requests across 10 projects:
+21 merged pull requests across 11 projects:
 
 | Project | Merged contribution |
 |---|---|
@@ -49,6 +49,7 @@ using causal uplift modelling.
 | [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) | [Fix changed-octave badges](https://github.com/sugarlabs/musicblocks/pull/10047), [fix the Key Namer award](https://github.com/sugarlabs/musicblocks/pull/9771) |
 | [relaycast](https://github.com/AgentWorkforce/relaycast) | [Serve `DELETE /v1/nodes/:name` on the self-host engine](https://github.com/AgentWorkforce/relaycast/pull/562) |
 | [trim-1](https://github.com/caveman-ai/trim-1) | [End marker lines in CRLF for CRLF input](https://github.com/caveman-ai/trim-1/pull/4) |
+| [Keploy](https://github.com/keploy/keploy) | [Put `--rm` before `--name` when `docker run` uses `--name=<value>`](https://github.com/keploy/keploy/pull/5251) |
 
 **In review:** [ceph/ceph-nvmeof](https://github.com/ceph/ceph-nvmeof/pulls?q=is%3Apr+author%3Aanshuman83-40) (2 approved), [DeepChem](https://github.com/deepchem/deepchem/pull/5193), [QuTiP](https://github.com/qutip/qutip-qtrl/pull/68), [SBOL-utilities](https://github.com/SynBioDex/SBOL-utilities/pulls?q=is%3Apr+author%3Aanshuman83-40) and more.
 
