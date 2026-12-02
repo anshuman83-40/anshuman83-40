@@ -6,7 +6,7 @@ deployed app, and contribute to open-source Python libraries.
 - 🧠 Built a **neural network from scratch in NumPy** (hand-written backpropagation, Adam, calibration) that
   predicts customer churn *and* how much a retention offer helps
 - 📊 Interested in causal inference, explainable ML and LLM tooling
-- 🌍 **21 merged pull requests** in open-source projects including kornia, aeon, scikit-hep/uproot5 and FOSSASIA
+- 🌍 **22 merged pull requests** in open-source projects including kornia, aeon, scikit-hep/uproot5 and FOSSASIA
 - 📫 [LinkedIn](https://www.linkedin.com/in/anshuman-nayan-22a588273/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anshuman%20Nayan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshuman-nayan-22a588273/)
@@ -35,7 +35,7 @@ using causal uplift modelling.
 
 ## 🌍 Open-source contributions
 
-21 merged pull requests across 11 projects:
+22 merged pull requests across 11 projects:
 
 | Project | Merged contribution |
 |---|---|
@@ -46,7 +46,7 @@ using causal uplift modelling.
 | [AOSSIE Gitcord](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot) | [Reject invalid GitHub usernames](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/126), [escape PR titles in the weekly digest](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/130), [re-check activity after a reminder](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/153), [match GitHub usernames case-insensitively](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/189) |
 | [FOSSASIA voxbento](https://github.com/fossasia/voxbento) | 4 UI pull requests moving inline styles to classes ([#661](https://github.com/fossasia/voxbento/pull/661), [#662](https://github.com/fossasia/voxbento/pull/662), [#695](https://github.com/fossasia/voxbento/pull/695), [#719](https://github.com/fossasia/voxbento/pull/719)), [validate OAuth client registration input](https://github.com/fossasia/voxbento/pull/735), [reconnect the embed captions socket](https://github.com/fossasia/voxbento/pull/993) |
 | [openGym](https://github.com/DuarteSantos8/openGym) | [Closable "no server" connection line](https://github.com/DuarteSantos8/openGym/pull/462) |
-| [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) | [Fix changed-octave badges](https://github.com/sugarlabs/musicblocks/pull/10047), [fix the Key Namer award](https://github.com/sugarlabs/musicblocks/pull/9771) |
+| [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) | [Fix changed-octave badges](https://github.com/sugarlabs/musicblocks/pull/10047), [fix the Key Namer award](https://github.com/sugarlabs/musicblocks/pull/9771), [don't count default action names as renamed chunks](https://github.com/sugarlabs/musicblocks/pull/10578) |
 | [relaycast](https://github.com/AgentWorkforce/relaycast) | [Serve `DELETE /v1/nodes/:name` on the self-host engine](https://github.com/AgentWorkforce/relaycast/pull/562) |
 | [trim-1](https://github.com/caveman-ai/trim-1) | [End marker lines in CRLF for CRLF input](https://github.com/caveman-ai/trim-1/pull/4) |
 | [Keploy](https://github.com/keploy/keploy) | [Put `--rm` before `--name` when `docker run` uses `--name=<value>`](https://github.com/keploy/keploy/pull/5251) |
